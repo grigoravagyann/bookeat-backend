@@ -70,14 +70,14 @@ public class BranchListingRulesTests
     [InlineData("O'Brien Smith", "OBrien S.")]
     [InlineData("Anahit 5-stars", "Anahit")]
     [InlineData("Abcdefghijklmnopqrstuvwxyzabc Zed", "Abcdefghijklmnopqrstuvwx Z.")]
-    [InlineData("ani@example.test", "Yalla diner")]
-    [InlineData("+374 91 000 999", "Yalla diner")]
-    [InlineData("www.example.am", "Yalla diner")]
-    [InlineData("instagram.com/ani", "Yalla diner")]
-    [InlineData("Ani2 Sargsyan", "Yalla diner")]
-    [InlineData("!!! ???", "Yalla diner")]
-    [InlineData("", "Yalla diner")]
-    [InlineData(null, "Yalla diner")]
+    [InlineData("ani@example.test", "Book[eat] diner")]
+    [InlineData("+374 91 000 999", "Book[eat] diner")]
+    [InlineData("www.example.am", "Book[eat] diner")]
+    [InlineData("instagram.com/ani", "Book[eat] diner")]
+    [InlineData("Ani2 Sargsyan", "Book[eat] diner")]
+    [InlineData("!!! ???", "Book[eat] diner")]
+    [InlineData("", "Book[eat] diner")]
+    [InlineData(null, "Book[eat] diner")]
     public void A_review_is_published_under_a_first_name_and_an_initial_and_never_contact_details(
         string? displayName, string expected)
     {

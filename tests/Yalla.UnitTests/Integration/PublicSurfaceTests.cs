@@ -253,7 +253,7 @@ public class PublicSurfaceTests(SqlServerFixture fixture)
         Assert.Equal(2, page.GetProperty("reviewCount").GetInt32());
         Assert.All(
             page.GetProperty("reviews").EnumerateArray(),
-            r => Assert.Equal("Yalla diner", r.GetProperty("authorName").GetString()));
+            r => Assert.Equal("Book[eat] diner", r.GetProperty("authorName").GetString()));
     }
 
     /// <summary>Every property name and string value in a JSON body, unescaped, one per line.</summary>

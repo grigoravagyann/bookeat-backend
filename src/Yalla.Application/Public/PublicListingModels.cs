@@ -130,7 +130,7 @@ public sealed record PublicTakeawayInfo(bool Enabled, int PrepMinutes);
 /// <summary>One published review.</summary>
 /// <param name="ReviewId">The review's id.</param>
 /// <param name="AuthorName">
-/// "Anahit S." - a first name and an initial, "Yalla diner" when the name cannot be shown. Never the
+/// "Anahit S." - a first name and an initial, "Book[eat] diner" when the name cannot be shown. Never the
 /// full name, a number, an email or any id. See <c>BranchReview.PublicAuthorName</c>.
 /// </param>
 /// <param name="Rating">1-5.</param>

@@ -55,7 +55,7 @@ public static class PublicEndpoints
 
         group.MapGet("/venues", GetVenuesAsync)
             .WithName("getPublicVenues")
-            .WithSummary("Every venue on Yalla, for the browse case")
+            .WithSummary("Every venue on Book[eat], for the browse case")
             .WithDescription(
                 "Active, non-suspended venues with their active branches: name, type, the slug pair "
                 + "that addresses each branch, its IANA `timeZoneId`, whether it is open now, and a "

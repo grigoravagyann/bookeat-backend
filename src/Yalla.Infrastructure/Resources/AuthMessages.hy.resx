@@ -59,32 +59,32 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="VerificationCode" xml:space="preserve">
-    <value>Ձեր Yalla կոդն է՝ {0}։ Այն վավեր է {1} րոպե։ Մի փոխանցեք այն ոչ ոքի։</value>
+    <value>Ձեր Book[eat] կոդն է՝ {0}։ Վավեր է {1} րոպե։ Մի փոխանցեք այն ոչ ոքի։</value>
     <comment>{0} is the six-digit code, {1} is how many minutes it lasts.</comment>
   </data>
   <data name="PasswordResetSubject" xml:space="preserve">
-    <value>Վերականգնեք Yalla-ի գաղտնաբառը</value>
+    <value>Վերականգնեք Book[eat]-ի գաղտնաբառը</value>
   </data>
   <data name="PasswordResetBody" xml:space="preserve">
     <value>Բացեք այս հղումը նոր գաղտնաբառ ընտրելու համար՝ {0}։ Հղումը վավեր է {1} րոպե։ Եթե դուք չեք պահանջել վերականգնում, պարզապես անտեսեք այս հաղորդագրությունը։</value>
     <comment>{0} is the reset link, {1} is how many minutes it lasts.</comment>
   </data>
   <data name="TelegramAskForContact" xml:space="preserve">
-    <value>Yalla մուտք գործելու համար կիսվեք ձեր հեռախոսահամարով՝ սեղմելով ներքևի կոճակը։ Yalla-ն ստանում է միայն այն համարը, որը Telegram-ը հաստատել է այս հաշվի համար։</value>
+    <value>Book[eat] մուտք գործելու համար կիսվեք ձեր հեռախոսահամարով՝ սեղմելով ներքևի կոճակը։ Book[eat]-ը ստանում է միայն այն համարը, որը Telegram-ը հաստատել է այս հաշվի համար։</value>
   </data>
   <data name="TelegramShareContactButton" xml:space="preserve">
     <value>Կիսվել իմ հեռախոսահամարով</value>
   </data>
   <data name="TelegramVerified" xml:space="preserve">
-    <value>Ձեր համարը հաստատված է։ Վերադարձեք Yalla հավելված՝ այն ինքնուրույն մուտք կգործի։</value>
+    <value>Ձեր համարը հաստատված է։ Վերադարձեք Book[eat] հավելված՝ այն ինքնուրույն մուտք կգործի։</value>
   </data>
   <data name="TelegramLinkExpired" xml:space="preserve">
-    <value>Այս հղման ժամկետն անցել է կամ այն արդեն օգտագործվել է։ Վերադարձեք Yalla հավելված և սկսեք նորից։</value>
+    <value>Այս հղման ժամկետն անցել է կամ այն արդեն օգտագործվել է։ Վերադարձեք Book[eat] հավելված և սկսեք նորից։</value>
   </data>
   <data name="TelegramContactMismatch" xml:space="preserve">
     <value>Սա ձեր սեփական կոնտակտը չէ։ Սեղմեք ներքևի կոճակը՝ այս Telegram հաշվին պատկանող համարով կիսվելու համար։</value>
   </data>
   <data name="TelegramUnknownCommand" xml:space="preserve">
-    <value>Այս բոտը միայն հաստատում է հեռախոսահամարները Yalla-ի համար։ Սկսելու համար բացեք հղումը Yalla հավելվածից։</value>
+    <value>Այս բոտը միայն հաստատում է հեռախոսահամարները Book[eat]-ի համար։ Սկսելու համար բացեք հղումը Book[eat] հավելվածից։</value>
   </data>
 </root>

@@ -59,32 +59,32 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="VerificationCode" xml:space="preserve">
-    <value>Ваш код Yalla: {0}. Он действителен {1} мин. Никому его не сообщайте.</value>
+    <value>Ваш код Book[eat]: {0}. Действителен {1} мин. Никому не сообщайте.</value>
     <comment>{0} is the six-digit code, {1} is how many minutes it lasts.</comment>
   </data>
   <data name="PasswordResetSubject" xml:space="preserve">
-    <value>Сброс пароля Yalla</value>
+    <value>Сброс пароля Book[eat]</value>
   </data>
   <data name="PasswordResetBody" xml:space="preserve">
     <value>Откройте ссылку, чтобы задать новый пароль: {0}. Ссылка действительна {1} мин. Если вы не запрашивали сброс, просто проигнорируйте это сообщение.</value>
     <comment>{0} is the reset link, {1} is how many minutes it lasts.</comment>
   </data>
   <data name="TelegramAskForContact" xml:space="preserve">
-    <value>Чтобы войти в Yalla, поделитесь своим номером телефона, нажав кнопку ниже. Yalla получает только номер, который Telegram подтвердил для этого аккаунта.</value>
+    <value>Чтобы войти в Book[eat], поделитесь своим номером телефона, нажав кнопку ниже. Book[eat] получает только номер, который Telegram подтвердил для этого аккаунта.</value>
   </data>
   <data name="TelegramShareContactButton" xml:space="preserve">
     <value>Поделиться моим номером</value>
   </data>
   <data name="TelegramVerified" xml:space="preserve">
-    <value>Ваш номер подтверждён. Вернитесь в приложение Yalla - оно войдёт само.</value>
+    <value>Ваш номер подтверждён. Вернитесь в приложение Book[eat] - оно войдёт само.</value>
   </data>
   <data name="TelegramLinkExpired" xml:space="preserve">
-    <value>Срок действия ссылки истёк или она уже использована. Вернитесь в приложение Yalla и начните заново.</value>
+    <value>Срок действия ссылки истёк или она уже использована. Вернитесь в приложение Book[eat] и начните заново.</value>
   </data>
   <data name="TelegramContactMismatch" xml:space="preserve">
     <value>Это не ваш собственный контакт. Нажмите кнопку ниже, чтобы поделиться номером, к которому привязан этот аккаунт Telegram.</value>
   </data>
   <data name="TelegramUnknownCommand" xml:space="preserve">
-    <value>Этот бот только подтверждает номера телефонов для Yalla. Откройте ссылку из приложения Yalla, чтобы начать.</value>
+    <value>Этот бот только подтверждает номера телефонов для Book[eat]. Откройте ссылку из приложения Book[eat], чтобы начать.</value>
   </data>
 </root>

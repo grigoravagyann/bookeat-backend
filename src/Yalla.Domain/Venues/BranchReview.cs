@@ -46,7 +46,7 @@ public sealed class BranchReview : Entity
     public const int VisitWindowDays = 180;
 
     /// <summary>What a review is published under when the name cannot be shown.</summary>
-    public const string AnonymousAuthorName = "Yalla diner";
+    public const string AnonymousAuthorName = "Book[eat] diner";
 
     /// <summary>The longest first name a review is published under.</summary>
     public const int MaxAuthorNameLength = 24;
@@ -349,13 +349,13 @@ public sealed class BranchReview : Entity
     /// The name a reply is signed with where the public reads it - the public reviews, the place's
     /// details and the author's own review: <see cref="PublicAuthorName"/>'s rule, "Aram H.", so a member
     /// of staff is shown no more fully than a diner is. Null when that rule would not publish the name -
-    /// not "Yalla diner", which stands in for a diner; the role signs the reply alone. The console keeps
+    /// not "Book[eat] diner", which stands in for a diner; the role signs the reply alone. The console keeps
     /// the full name.
     /// </summary>
     public static string? PublicReplyAuthorName(string? fullName) => ShortName(fullName);
 
     /// <summary>
-    /// The name a review is published under: "Anahit S.", "Narek", or "Yalla diner".
+    /// The name a review is published under: "Anahit S.", "Narek", or "Book[eat] diner".
     /// </summary>
     /// <remarks>
     /// <para>
@@ -365,9 +365,9 @@ public sealed class BranchReview : Entity
     /// </para>
     /// <list type="number">
     /// <item>Take the first word of the display name.</item>
-    /// <item>If it contains <c>@</c>, a digit, <c>/</c> or <c>www.</c>, publish "Yalla diner".</item>
+    /// <item>If it contains <c>@</c>, a digit, <c>/</c> or <c>www.</c>, publish "Book[eat] diner".</item>
     /// <item>Otherwise keep only letters (any script) and hyphens, at most
-    /// <see cref="MaxAuthorNameLength"/> of them; nothing left is "Yalla diner" too.</item>
+    /// <see cref="MaxAuthorNameLength"/> of them; nothing left is "Book[eat] diner" too.</item>
     /// <item>Add the second word's initial and a full stop, only when that word starts with a letter.</item>
     /// </list>
     /// </remarks>

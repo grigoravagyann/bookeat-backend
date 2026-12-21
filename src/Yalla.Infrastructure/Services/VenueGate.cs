@@ -41,7 +41,7 @@ internal static class VenueGate
 
         if (venue.IsDeleted)
         {
-            throw new BranchUnavailableException(branch.Id, "the venue is no longer on Yalla.");
+            throw new BranchUnavailableException(branch.Id, "the venue is no longer on Book[eat].");
         }
 
         if (venue.IsSuspended)

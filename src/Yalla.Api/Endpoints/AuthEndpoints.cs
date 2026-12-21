@@ -67,7 +67,7 @@ public static class AuthEndpoints
                 + "The response is **identical** whether or not the number already has an account. "
                 + "Nothing here reads the account table, so there is no field and no timing "
                 + "difference to tell the two apart - this endpoint cannot be used to ask who has "
-                + "a Yalla account.\n\n"
+                + "a Book[eat] account.\n\n"
                 + "Rate limited per address by the pipeline and per phone number by the service. "
                 + "Codes cost money to send, so an unlimited request endpoint is an invoice "
                 + "generator.\n\n"
