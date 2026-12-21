@@ -72,7 +72,7 @@ public static class OrderingEndpoints
             .Produces<BranchMenuView>()
             .ProducesProblemDetails(StatusCodes.Status404NotFound, "No such branch.")
             .ProducesProblemDetails(
-                StatusCodes.Status409Conflict, "The venue is suspended or no longer on Yalla.");
+                StatusCodes.Status409Conflict, "The venue is suspended or no longer on Book[eat].");
     }
 
     // ---------------------------------------------------------------------------------------

@@ -149,13 +149,13 @@ same five beside `listing.reviewCount`.
 `authorName` (K8):
 
 1. Take the first word of the display name.
-2. If it contains `@`, a digit, `/` or `www.`, the name is `"Yalla diner"`.
+2. If it contains `@`, a digit, `/` or `www.`, the name is `"Book[eat] diner"`.
 3. Otherwise keep only letters (any script) and hyphens, at most 24 characters; nothing left is
-   `"Yalla diner"` too.
+   `"Book[eat] diner"` too.
 4. Add `" X."` - the second word's initial - only when the second word starts with a letter.
 
 So `"Anahit Sargsyan"` → `"Anahit S."`, `"Անահիտ Սարգսյան"` → `"Անահիտ Ս."`, `"Narek"` → `"Narek"`,
-`"ani@example.test"` and `"+374 91 000 999"` → `"Yalla diner"`, and no display name → `"Yalla diner"`.
+`"ani@example.test"` and `"+374 91 000 999"` → `"Book[eat] diner"`, and no display name → `"Book[eat] diner"`.
 
 ### `GET /api/public/branches/{branchId}/rooms` → `PublicBranchRooms`
 
@@ -549,7 +549,7 @@ participant, the tablet, the staff member - and per remote address otherwise.
 With `DevSeed:Enabled` true - on in `appsettings.Development.json`, and never registered outside
 Development - every start seeds, idempotently:
 
-- **The demo venue and branch**: venue `yalla-demo` ("Yalla Demo Cafe", a cafe), branch
+- **The demo venue and branch**: venue `yalla-demo` ("Book[eat] Demo Cafe", a cafe), branch
   `yerevan-centre` ("Yerevan Centre", 12 Abovyan Street, `Asia/Yerevan`, with every feature allowed (Full) so tabs and
   ordering work), a waiter and a manager, eight tables (labels 1-4 seat two, 5-7 seat four, 8 seats
   ten) and opening hours.

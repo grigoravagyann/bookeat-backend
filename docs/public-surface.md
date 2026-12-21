@@ -95,10 +95,10 @@ name a review is published under is derived from the display name, never stored 
 name:
 
 1. Take the first word of the display name.
-2. If it contains `@`, a digit, `/` or `www.`, the name is `Yalla diner` - that first word is where
+2. If it contains `@`, a digit, `/` or `www.`, the name is `Book[eat] diner` - that first word is where
    people type an email address, a phone number or a link.
 3. Otherwise keep only letters (any script) and hyphens, at most 24 of them; if nothing is left, the
-   name is `Yalla diner` too.
+   name is `Book[eat] diner` too.
 4. Add the second word's initial and a full stop only when that word starts with a letter:
    `Anahit S.`, `Անահիտ Ս.`, `Narek`.
 
@@ -167,7 +167,7 @@ So the two states a client needs are carried where they actually live:
 | The diner asks | The API says |
 | --- | --- |
 | "Is it worth going tonight?" | **200** with `isOpenNow: false` — closed now, still has hours and a menu to read |
-| "Is this place still on Yalla?" | **404** — suspended, deleted, switched off, or never existed, indistinguishably |
+| "Is this place still on Book[eat]?" | **404** — suspended, deleted, switched off, or never existed, indistinguishably |
 
 ### `policy` — what is published, and what is not
 

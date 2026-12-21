@@ -41,7 +41,7 @@ public static class SwaggerExtensions
         {
             options.SwaggerDoc(DocumentName, new OpenApiInfo
             {
-                Title = "Yalla API",
+                Title = "Book[eat] API",
                 Version = DocumentName,
                 Description =
                     "Table reservation and in-app ordering for restaurants and cafes. Consumed by "
@@ -151,8 +151,8 @@ public static class SwaggerExtensions
         app.UseSwagger(options => options.RouteTemplate = "swagger/{documentName}/swagger.json");
         app.UseSwaggerUI(options =>
         {
-            options.SwaggerEndpoint($"/swagger/{DocumentName}/swagger.json", "Yalla API v1");
-            options.DocumentTitle = "Yalla API";
+            options.SwaggerEndpoint($"/swagger/{DocumentName}/swagger.json", "Book[eat] API v1");
+            options.DocumentTitle = "Book[eat] API";
             options.DisplayRequestDuration();
         });
 

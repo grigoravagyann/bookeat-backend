@@ -30,7 +30,7 @@ namespace Yalla.Application.Reservations;
 /// <param name="Unmarked">
 /// Bookings whose time came and went with nobody on the floor settling them (review S5): confirmed and past their end
 /// with nobody seating or marking them, or opened only from the booking code with nothing ordered or paid. Neither a
-/// visit nor a no-show - most often a venue that does not seat guests in Yalla.
+/// visit nor a no-show - most often a venue that does not seat guests in Book[eat].
 /// </param>
 /// <param name="IsNewGuest">Nothing booked in the window: show a neutral "new guest", never a warning.</param>
 /// <param name="TakeawayNoShows">

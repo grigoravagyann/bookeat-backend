@@ -114,7 +114,7 @@ public class BranchReviewReplyTests
     [InlineData("   ")]
     public void A_name_that_looks_like_contact_details_is_not_published_at_all(string fullName)
     {
-        // Not "Yalla diner": that is a diner's stand-in, and a reply is the venue's. The role signs it alone.
+        // Not "Book[eat] diner": that is a diner's stand-in, and a reply is the venue's. The role signs it alone.
         Assert.Null(BranchReview.PublicReplyAuthorName(fullName));
     }
 

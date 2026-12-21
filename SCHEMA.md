@@ -91,7 +91,7 @@ repeated; the service turns a violation into "already reviewed" on create and a 
 Only a phone-verified account may write one, checked from the stored row, and a first one only
 after a visit to the branch in the last 180 days - a Seated or Completed booking, or a
 `TabParticipants` row on one of its tabs. Both foreign keys Restrict. The public name is derived
-(`Anahit S.`, or `Yalla diner` when the first word looks like contact details), never stored and never
+(`Anahit S.`, or `Book[eat] diner` when the first word looks like contact details), never stored and never
 the full name. `UpdatedAtUtc` moves only when the rating or text actually changes, so
 `UpdatedAtUtc <> CreatedAtUtc` is what "edited" means. `(BranchId, CreatedAtUtc)` is the index the
 reviews page and the moderation list read, newest written first.

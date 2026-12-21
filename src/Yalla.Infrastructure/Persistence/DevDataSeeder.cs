@@ -49,7 +49,7 @@ internal sealed class DevDataSeeder(
 
         if (venue is null)
         {
-            venue = new Venue("Yalla Demo Cafe", VenueType.Cafe, VenueSlug);
+            venue = new Venue("Book[eat] Demo Cafe", VenueType.Cafe, VenueSlug);
             db.Venues.Add(venue);
             logger.LogInformation("Seeding development venue {Slug}.", VenueSlug);
         }

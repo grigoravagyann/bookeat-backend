@@ -119,7 +119,7 @@ public enum BookingBlockLiftCause
 /// </summary>
 public sealed class NoShowUndoWindowClosedException(DateTime undoableUntilUtc)
     : DomainStateException(
-        "This no-show can no longer be withdrawn: that service day is over. Ask Yalla support if it was a mistake.")
+        "This no-show can no longer be withdrawn: that service day is over. Ask Book[eat] support if it was a mistake.")
 {
     public const string ErrorCode = "no-show-undo-window-closed";
 

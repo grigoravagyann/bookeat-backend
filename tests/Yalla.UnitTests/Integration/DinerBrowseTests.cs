@@ -286,7 +286,7 @@ public sealed class DinerBrowseTests(SqlServerFixture fixture)
         Assert.Equal(2, page.GetProperty("reviewCount").GetInt32());
         Assert.Equal(3.0, page.GetProperty("rating").GetDouble());
         Assert.Equal(2, page.GetProperty("reviews").GetArrayLength());
-        Assert.Equal("Yalla diner", page.GetProperty("reviews")[0].GetProperty("authorName").GetString());
+        Assert.Equal("Book[eat] diner", page.GetProperty("reviews")[0].GetProperty("authorName").GetString());
 
         var detail = await anyone.GetFromJsonAsync<JsonElement>($"/api/public/branches/{mine.BranchId}");
         Assert.Equal(3.0, detail.GetProperty("listing").GetProperty("rating").GetDouble());

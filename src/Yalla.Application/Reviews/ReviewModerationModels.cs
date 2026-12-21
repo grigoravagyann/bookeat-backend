@@ -47,7 +47,7 @@ public static class ReviewModerationFilters
 /// <param name="Reply">The venue's public reply, or null. Shown here on hidden reviews too.</param>
 /// <param name="HiddenByName">
 /// The full name of the venue staff member who took it down, read live. Null when it is shown, and when
-/// the platform took it down - the console says "the Yalla team" and never names a platform admin.
+/// the platform took it down - the console says "the Book[eat] team" and never names a platform admin.
 /// </param>
 public sealed record ModeratedReviewView(
     Guid ReviewId,
